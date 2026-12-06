@@ -1,0 +1,22 @@
+{
+  "task_id": "dogfood-001",
+  "command": "DOGFOOD_TARGET=fixed python -m unittest tests.test_calc -v",
+  "exit_code": 0,
+  "result": "pass",
+  "summary": "Ran 4 tests in 0.001s - OK (4 passed, 0 failed)",
+  "executor": "caller-host-cli",
+  "timestamp": "2026-11-24T11:00:23+08:00",
+  "reproducible": true,
+  "run_id": "dogfood-20261124-001",
+  "log_excerpt": "test_empty_returns_zero ... ok\ntest_negative ... ok\ntest_normal ... ok\ntest_single ... ok\nRan 4 tests in 0.001s\nOK",
+  "rerun": {
+    "run_id": "dogfood-20261124-002",
+    "timestamp": "2026-11-24T11:00:24+08:00",
+    "exit_code": 0,
+    "result": "pass",
+    "log_file": "examples/dogfood/logs/verify-run2.txt"
+  },
+  "log_file": "examples/dogfood/logs/verify-run1.txt",
+  "reproduce_log_file": "examples/dogfood/logs/reproduce.txt",
+  "notes": "验证时间 11:00:23 晚于 fixed/calc.py 产生时间 10:57:39，时间线成立。buggy 版同命令 1 error（ZeroDivisionError，exit=1，见 reproduce.txt）；fixed 版两次执行均 4/4 OK（exit=0，见 verify-run1.txt 与 verify-run2.txt）。由调用方宿主 shell 执行，技能本体仅静态读码/出 diff/静态校验，未执行任何目标代码。"
+}

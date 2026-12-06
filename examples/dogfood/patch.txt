@@ -1,0 +1,9 @@
+--- buggy/calc.py	2026-11-24 10:57:24.763342400 +0800
++++ fixed/calc.py	2026-11-24 10:57:39.934663300 +0800
+@@ -3,4 +3,6 @@
+ 
+ def mean(values):
+     """返回数值列表的算术平均值。"""
++    if not values:
++        return 0.0
+     return sum(values) / len(values)

@@ -1,0 +1,13 @@
+{
+  "task_id": "contract-smoke-test",
+  "command": "python -m pytest tests/test_foo.py -q",
+  "exit_code": 0,
+  "result": "pass",
+  "summary": "12 passed, 0 failed",
+  "executor": "ci-runner-smoke",
+  "timestamp": "2026-11-24T11:05:00+08:00",
+  "reproducible": true,
+  "run_id": "smoke-20261124-001",
+  "log_excerpt": "tests/test_foo.py ............ [100%]\n12 passed in 0.31s",
+  "notes": "假数据，仅供跑通 verification-result 接口契约，不代表真实测试通过"
+}

@@ -1,0 +1,9 @@
+# 仅供跑通接口契约的假 diff —— 不代表真实 bug 修复，不得当成 dogfood 成果
+# 真实 dogfood 见 references/dogfood-report.md
+--- a/example/foo.py
++++ b/example/foo.py
+@@ -10,3 +10,3 @@ def divide(a, b):
+     if b == 0:
+-        return a / b   # 除零会抛 ZeroDivisionError
++        return 0       # 边界：除零返回 0（示例占位，非真实修复）
+     return a / b
